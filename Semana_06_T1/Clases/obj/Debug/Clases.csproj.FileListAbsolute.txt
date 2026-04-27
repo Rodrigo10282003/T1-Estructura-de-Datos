@@ -1,0 +1,8 @@
+C:\Users\asus\source\repos\Semana_06_T1\Clases\bin\Debug\Clases.exe.config
+C:\Users\asus\source\repos\Semana_06_T1\Clases\bin\Debug\Clases.exe
+C:\Users\asus\source\repos\Semana_06_T1\Clases\bin\Debug\Clases.pdb
+C:\Users\asus\source\repos\Semana_06_T1\Clases\obj\Debug\Clases.csproj.AssemblyReference.cache
+C:\Users\asus\source\repos\Semana_06_T1\Clases\obj\Debug\Clases.csproj.CoreCompileInputs.cache
+C:\Users\asus\source\repos\Semana_06_T1\Clases\obj\Debug\Clases.exe
+C:\Users\asus\source\repos\Semana_06_T1\Clases\obj\Debug\Clases.pdb
+C:\Users\asus\source\repos\Semana_06_T1\Clases\obj\Debug\Clases.exe.config
